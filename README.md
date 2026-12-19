@@ -1,11 +1,10 @@
 # Neurama · Libemor
 
-Centro de actividades de Libemor con perfiles profesionales, pacientes y calendario por cuenta. Usa el starter Vinext de Sites para la API y D1 para los datos persistentes. La colección y las cuatro aplicaciones se sirven desde `public/`.
+Centro de actividades con perfiles profesionales, pacientes y calendario por cuenta. Usa el starter Vinext de Sites para la API y D1 para los datos persistentes. La colección y las cuatro aplicaciones se sirven desde `public/`.
 
 ## Colección
 
 - Cuatro aplicaciones completas en `public/actividades`: Chef por un día, Estación de sonidos, Misión mochila y Primero el plan. Se abren dentro de un iframe del mismo origen, con su propio contexto, estilos, sonido y registros.
-- Cinco materiales de Canva: Restas con dinosaurios, Organizo mi tarea, Misiones de superhéroes, Mini tienda e Historias en la escuela. Se utilizan los enlaces de consulta y edición devueltos por Canva; se conservan los originales.
 - Acceso adicional al formato de actividad creado anteriormente en Google Docs, conservado como plantilla en blanco.
 - Búsqueda por nombre, proceso y contexto; filtros por proceso/tipo; favoritos.
 - Plan de sesión con minutos editables, orden, marcas de realización y descarga TXT.
