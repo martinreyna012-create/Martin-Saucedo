@@ -1,4 +1,4 @@
-# Neurama · Libemor
+# Neurama 
 
 Centro de actividades con perfiles profesionales, pacientes y calendario por cuenta. Usa el starter Vinext de Sites para la API y D1 para los datos persistentes. La colección y las cuatro aplicaciones se sirven desde `public/`.
 
