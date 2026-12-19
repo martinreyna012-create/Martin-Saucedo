@@ -10,7 +10,7 @@ export const activities = [
     steps:['Elige Retos de memoria o Recetas por niveles y ajusta la dificultad.','En memoria, observa el pedido y prepáralo cuando se oculte. En recetas, estudia el recetario antes de la fase.','Escucha los cambios y restricciones del cliente; adapta tu preparación y revisa antes de servir.'],
     settings:'De 1 a 3 hamburguesas; exposición de 5, 10 o 15 segundos en memoria; 3 fases de 5 niveles en recetas. Preparación de 60 a 120 segundos según el pedido. En memoria elige servicios de 3, 5 o 10 clientes. Resultados completos al final. Sonido ambiental opcional.',
     observe:'Omisiones, ingredientes extra, actualización del pedido, apoyos y exactitud de la preparación. La entrega se registra por separado.',
-    path:'actividades/chef/',original:'https://restaurante-chef-libemor.glossynewt10.chatgpt.site'
+    path:'actividades/chef/'
   },
   {
     id:'sonidos',title:'Estación de sonidos',eyebrow:'ESCUCHA · DISTINGUE · RESPONDE',kind:'app',theme:'blue',art:'headphones',minutes:5,
@@ -20,7 +20,7 @@ export const activities = [
     steps:['Escucha los seis sonidos y elige con el terapeuta a cuál responder.','Completa la práctica para comprobar que se entiende la regla.','Realiza los bloques, descansa entre ellos y revisa el registro al terminar.'],
     settings:'Campana, tambor, silbido, gotas, claxon o perro como objetivo; bloques de 1 a 3 minutos y ritmo ajustable.',
     observe:'Aciertos, omisiones, respuestas ante distractores y pausas. Puedes descargar el registro de la actividad.',
-    path:'actividades/sonidos/',original:'https://estacion-sonidos-libemor.glossynewt10.chatgpt.site'
+    path:'actividades/sonidos/'
   },
   {
     id:'mochila',title:'Misión mochila',eyebrow:'ESCUCHA · RECUERDA · ACTUALIZA',kind:'app',theme:'sage',art:'backpack',minutes:10,
@@ -40,7 +40,7 @@ export const activities = [
     steps:['Elige una situación de escuela, compras o casa.','Define la meta y acomoda las cuatro acciones antes de actuar.','Revisa el orden, ponlo en marcha y reflexiona sobre qué apoyo te ayudó.'],
     settings:'Cuatro acciones por reto y tres cálculos relacionados sobre cantidades, tiempo o presupuesto. Operaciones y calculadora opcionales; sin límite de tiempo.',
     observe:'Identificación de la meta, pasos que deben ir primero, revisión de la secuencia y apoyos de planeación o cálculo.',
-    path:'actividades/plan/',original:'https://primero-el-plan-libemor.glossynewt10.chatgpt.site'
+    path:'actividades/plan/'
   },
   {
     id:'aves',title:'Vuelo de colores',eyebrow:'OBSERVA · ELIGE · ESPERA',kind:'app',theme:'sage',art:'birds',minutes:2,
@@ -113,5 +113,5 @@ export function cleanPlan(plan) {
  if(!Array.isArray(plan))return [];const out=[],seen=new Set();for(const p of plan){if(!p||seen.has(p.id))continue;try{const item=normalizePlan([{...p,minutes:Math.min(60,Math.max(1,Math.round(Number(p.minutes)||10)))}])[0];seen.add(item.id);out.push(item);}catch{}}return out;
 }
 export function planText(plan) {
-  return ['NEURAMA · LIBEMOR','Plan de sesión','',...plan.map((p,i)=>{const a=activities.find(a=>a.id===p.id);return `${i+1}. ${a?.title||p.custom?.title||'Actividad'} · ${p.minutes} min\n   ${a?a.tags.join(' · '):p.custom?.goal||'Actividad propia'}`;}),'',`Tiempo previsto: ${plan.reduce((s,p)=>s+p.minutes,0)} minutos`,'Los tiempos son orientativos y se ajustan en sesión.'].join('\n');
+  return ['NEURAMA','Plan de sesión','',...plan.map((p,i)=>{const a=activities.find(a=>a.id===p.id);return `${i+1}. ${a?.title||p.custom?.title||'Actividad'} · ${p.minutes} min\n   ${a?a.tags.join(' · '):p.custom?.goal||'Actividad propia'}`;}),'',`Tiempo previsto: ${plan.reduce((s,p)=>s+p.minutes,0)} minutos`,'Los tiempos son orientativos y se ajustan en sesión.'].join('\n');
 }
