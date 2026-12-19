@@ -46,7 +46,6 @@ Los materiales de Canva se confirmaron por sus identificadores de diseño. Las c
 - Plan por cita con actividades de Neurama y actividades propias: objetivo, instrucciones, enlace y tiempo editable; orden y descarga TXT.
 - API con identidad obligatoria y todas las consultas restringidas al propietario; comprobación atómica de cruces de horario, validación y versiones para evitar sobreescrituras.
 - Modo de demostración explícito, con datos ficticios solo en memoria cuando no se puede acceder a la cuenta. No altera la autenticación del sitio.
-- Se eliminó la leyenda «por Libemor» debajo de la marca Neurama; se conservó el logotipo original.
 
 ### Desarrollo
 
